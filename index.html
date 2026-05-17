@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3 JavaScript Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <h1>JavaScript Mini Projects</h1>
+  </nav>
+
+  <div class="container">
+
+    <!--TO DO LIST -->
+
+    <section class="card">
+      <h2>1- To Do List</h2>
+
+      <div class="todo-input">
+        <input type="text" id="taskInput" placeholder="Enter task...">
+        <button onclick="addTask()">Add</button>
+      </div>
+
+      <div id="taskList"></div>
+    </section>
+
+
+    <!-- COLOR GENERATOR-->
+
+    <section class="card">
+      <h2>2- Color Palette Generator</h2>
+
+      <button class="generate-btn" onclick="generatePalette()">
+        Generate Colors
+      </button>
+
+      <div id="palette"></div>
+    </section>
+
+
+
+
+    <!--TABLE GENERATOR-->
+
+<section class="card">
+
+  <h2>Project 3: Table Generator</h2>
+
+  <button class="generate-btn" onclick="generateTable()">
+    Generate Table
+  </button>
+
+  <div id="tableContainer"></div>
+
+</section>
+
+  
+
+    </div>
+    <script src="js.js"></script>
+</body>
+</html>
